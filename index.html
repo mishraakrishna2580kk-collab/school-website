@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Excellence International School | Shaping Future Leaders</title>
+    <meta name="description" content="St. Excellence International School - nurturing talent, building character since 1995.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<!-- Announcement Bar -->
+<div class="announce-bar" id="announceBar">
+    🎓 Admissions Open for 2025-26 — Limited Seats Available! <a href="#contact" style="color:#fbbf24;text-decoration:underline;margin-left:8px">Apply Now</a>
+    <button class="close-btn" onclick="document.getElementById('announceBar').style.display='none'">&times;</button>
+</div>
+
+<!-- Navigation -->
+<nav class="glass-nav" id="navbar">
+    <div class="nav-inner">
+        <a href="#home" class="nav-logo">
+            <div class="icon-box"><i data-lucide="graduation-cap"></i></div>
+            <span>St. Excellence</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#faculty">Faculty</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a href="#contact" class="nav-cta">Join Us</a>
+        <button class="mobile-toggle" id="mobileToggle"><i data-lucide="menu"></i></button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#faculty">Faculty</a><a href="#gallery">Gallery</a>
+        <a href="#courses">Courses</a><a href="#events">Events</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-blob1"></div>
+    <div class="hero-blob2"></div>
+    <div class="hero-inner">
+        <div>
+            <div class="hero-badge"><span class="dot"></span> Admissions Open 2025-26</div>
+            <h1>Nurturing Minds, <span class="highlight">Empowering</span> Futures.</h1>
+            <p class="subtitle">Experience world-class education combining academic excellence with character development and modern innovation since 1995.</p>
+            <div class="hero-btns">
+                <a href="#courses" class="btn-primary">Explore Courses <i data-lucide="arrow-right" style="width:18px;height:18px"></i></a>
+                <a href="#about" class="btn-outline">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/hero.png" alt="St. Excellence Campus">
+            <div class="hero-float-card top">
+                <div class="card-icon" style="background:#10b981"><i data-lucide="users" style="width:20px;height:20px"></i></div>
+                <div><strong>5000+</strong><br><small style="color:#64748b">Students Enrolled</small></div>
+            </div>
+            <div class="hero-float-card bottom">
+                <div class="card-icon" style="background:#f59e0b"><i data-lucide="trophy" style="width:20px;height:20px"></i></div>
+                <div><strong>50+ Awards</strong><br><small style="color:#64748b">National Level</small></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats -->
+<section class="stats">
+    <div class="stats-inner">
+        <div class="stat-item reveal"><div class="stat-num" data-target="5000">0</div><div class="stat-label">Students Enrolled</div></div>
+        <div class="stat-item reveal"><div class="stat-num" data-target="250">0</div><div class="stat-label">Expert Faculty</div></div>
+        <div class="stat-item reveal"><div class="stat-num" data-target="30">0</div><div class="stat-label">Years of Excellence</div></div>
+        <div class="stat-item reveal"><div class="stat-num" data-target="98">0</div><div class="stat-label">% Placement Rate</div></div>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section" style="background:#fff">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-badge">Our Heritage</div>
+            <h2 class="section-title">Legacy of Academic Excellence</h2>
+            <p class="section-subtitle">Founded in 1995, St. Excellence International School provides holistic learning that encourages curiosity, creativity, and critical thinking.</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-card reveal">
+                <div class="about-icon"><i data-lucide="book-open"></i></div>
+                <h4>Advanced Curriculum</h4>
+                <p>CBSE & ICSE affiliated with integrated STEM education, coding, robotics and AI modules from Grade 6 onwards.</p>
+            </div>
+            <div class="about-card reveal">
+                <div class="about-icon"><i data-lucide="users"></i></div>
+                <h4>Expert Faculty</h4>
+                <p>250+ qualified educators with M.Ed & PhD degrees, trained in modern pedagogy with 15:1 student-teacher ratio.</p>
+            </div>
+            <div class="about-card reveal">
+                <div class="about-icon"><i data-lucide="trophy"></i></div>
+                <h4>Global Recognition</h4>
+                <p>Ranked among Top 50 schools nationally. 50+ awards in academics, sports & community service over the last decade.</p>
+            </div>
+            <div class="about-card reveal">
+                <div class="about-icon"><i data-lucide="laptop"></i></div>
+                <h4>Smart Classrooms</h4>
+                <p>100% digitally equipped classrooms with interactive whiteboards, tablets and high-speed Wi-Fi campus-wide.</p>
+            </div>
+            <div class="about-card reveal">
+                <div class="about-icon"><i data-lucide="heart"></i></div>
+                <h4>Student Wellbeing</h4>
+                <p>Dedicated counseling team, peer mentoring program, and wellness activities to ensure mental health support.</p>
+            </div>
+            <div class="about-card reveal">
+                <div class="about-icon"><i data-lucide="globe"></i></div>
+                <h4>International Exchange</h4>
+                <p>Partnerships with schools in 12 countries offering student exchange programs and global exposure trips.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="section">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-badge">Campus Life</div>
+            <h2 class="section-title">Explore Our Campus</h2>
+            <p class="section-subtitle">State-of-the-art facilities designed to inspire learning and growth.</p>
+        </div>
+        <div class="gallery-grid reveal">
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="images/hero.png" alt="Campus View">
+                <div class="gallery-overlay"><span>Campus Aerial View</span></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="images/lab.png" alt="Science Lab">
+                <div class="gallery-overlay"><span>Science Laboratory</span></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="images/sports.png" alt="Sports Ground">
+                <div class="gallery-overlay"><span>Sports Complex</span></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="images/library.png" alt="Library">
+                <div class="gallery-overlay"><span>Digital Library</span></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="images/classroom.png" alt="Smart Classroom">
+                <div class="gallery-overlay"><span>Smart Classroom</span></div>
+            </div>
+            <div class="gallery-item" onclick="openLightbox(this)">
+                <img src="images/event.png" alt="Annual Day">
+                <div class="gallery-overlay"><span>Annual Day Celebration</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Faculty Section -->
+<section id="faculty" class="section" style="background:#fff">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-badge">Our Team</div>
+            <h2 class="section-title">Meet Our Distinguished Faculty</h2>
+            <p class="section-subtitle">Our educators bring decades of experience from top institutions, dedicated to shaping the next generation.</p>
+        </div>
+        <div class="faculty-grid">
+            <div class="faculty-card reveal">
+                <div class="faculty-avatar"><div class="avatar-circle">DR</div></div>
+                <div class="faculty-info">
+                    <h4>Dr. Rajesh Kumar</h4>
+                    <div class="designation">Principal & Director</div>
+                    <div class="experience">Ph.D. Education (Delhi University) • 28 years experience • Former CBSE Board Examiner</div>
+                    <div class="faculty-tags"><span>Leadership</span><span>Policy</span><span>Administration</span></div>
+                </div>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="faculty-avatar" style="background:linear-gradient(135deg,#fef3c7,#fde68a)"><div class="avatar-circle" style="background:linear-gradient(135deg,#d97706,#f59e0b)">SM</div></div>
+                <div class="faculty-info">
+                    <h4>Prof. Sunita Mehta</h4>
+                    <div class="designation">Head of Science Department</div>
+                    <div class="experience">M.Sc. Physics (IIT Delhi) • 22 years experience • Published 15+ research papers in international journals</div>
+                    <div class="faculty-tags"><span>Physics</span><span>Research</span><span>STEM</span></div>
+                </div>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="faculty-avatar" style="background:linear-gradient(135deg,#d1fae5,#a7f3d0)"><div class="avatar-circle" style="background:linear-gradient(135deg,#059669,#10b981)">AV</div></div>
+                <div class="faculty-info">
+                    <h4>Dr. Anil Verma</h4>
+                    <div class="designation">Head of Mathematics</div>
+                    <div class="experience">Ph.D. Mathematics (BHU) • 20 years experience • JEE/Olympiad coaching specialist • 50+ IIT selections</div>
+                    <div class="faculty-tags"><span>Mathematics</span><span>JEE Prep</span><span>Olympiad</span></div>
+                </div>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="faculty-avatar" style="background:linear-gradient(135deg,#ede9fe,#ddd6fe)"><div class="avatar-circle" style="background:linear-gradient(135deg,#7c3aed,#8b5cf6)">PS</div></div>
+                <div class="faculty-info">
+                    <h4>Ms. Priya Singh</h4>
+                    <div class="designation">Head of Computer Science</div>
+                    <div class="experience">M.Tech CS (NIT Trichy) • 15 years experience • Google Certified Educator • NPTEL Course Coordinator</div>
+                    <div class="faculty-tags"><span>Coding</span><span>AI/ML</span><span>Robotics</span></div>
+                </div>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="faculty-avatar" style="background:linear-gradient(135deg,#fce7f3,#fbcfe8)"><div class="avatar-circle" style="background:linear-gradient(135deg,#db2777,#ec4899)">NK</div></div>
+                <div class="faculty-info">
+                    <h4>Dr. Neha Kapoor</h4>
+                    <div class="designation">Head of English & Literature</div>
+                    <div class="experience">Ph.D. English Literature (JNU) • 18 years experience • Cambridge Assessment certified • Debate coach</div>
+                    <div class="faculty-tags"><span>English</span><span>Literature</span><span>Debate</span></div>
+                </div>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="faculty-avatar" style="background:linear-gradient(135deg,#ecfdf5,#d1fae5)"><div class="avatar-circle" style="background:linear-gradient(135deg,#0d9488,#14b8a6)">RG</div></div>
+                <div class="faculty-info">
+                    <h4>Mr. Rohit Gupta</h4>
+                    <div class="designation">Sports Director</div>
+                    <div class="experience">B.P.Ed (LNIPE Gwalior) • 16 years experience • Former national-level cricketer • NIS certified coach</div>
+                    <div class="faculty-tags"><span>Cricket</span><span>Athletics</span><span>Fitness</span></div>
+                </div>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="faculty-avatar" style="background:linear-gradient(135deg,#fff7ed,#fed7aa)"><div class="avatar-circle" style="background:linear-gradient(135deg,#c2410c,#ea580c)">MJ</div></div>
+                <div class="faculty-info">
+                    <h4>Dr. Meera Joshi</h4>
+                    <div class="designation">Head of Social Sciences</div>
+                    <div class="experience">Ph.D. History (AMU) • 19 years experience • Author of 3 textbooks • NCERT consultant</div>
+                    <div class="faculty-tags"><span>History</span><span>Geography</span><span>Civics</span></div>
+                </div>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="faculty-avatar" style="background:linear-gradient(135deg,#f0f9ff,#bae6fd)"><div class="avatar-circle" style="background:linear-gradient(135deg,#0369a1,#0ea5e9)">KR</div></div>
+                <div class="faculty-info">
+                    <h4>Ms. Kavita Rao</h4>
+                    <div class="designation">Student Counselor</div>
+                    <div class="experience">M.A. Psychology (TISS Mumbai) • 12 years experience • Certified child psychologist • Career guidance expert</div>
+                    <div class="faculty-tags"><span>Counseling</span><span>Psychology</span><span>Careers</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section class="section">
+    <div class="section-inner">
+        <div class="why-grid">
+            <div>
+                <div class="section-badge">Why Choose Us</div>
+                <h2 class="section-title">What Sets Us Apart</h2>
+                <p class="section-subtitle" style="margin-bottom:32px">We go beyond textbooks to create well-rounded individuals ready for the future.</p>
+                <div class="why-features">
+                    <div class="why-feature reveal">
+                        <div class="wf-icon" style="background:linear-gradient(135deg,#1e40af,#3b82f6)"><i data-lucide="shield-check" style="width:22px;height:22px"></i></div>
+                        <div><h4>CBSE & ICSE Dual Affiliation</h4><p>Flexibility to choose between India's top two boards with seamless curriculum transition support.</p></div>
+                    </div>
+                    <div class="why-feature reveal">
+                        <div class="wf-icon" style="background:linear-gradient(135deg,#7c3aed,#a78bfa)"><i data-lucide="monitor-smartphone" style="width:22px;height:22px"></i></div>
+                        <div><h4>100% Digital Infrastructure</h4><p>Smart classrooms, 1:1 tablet program, coding labs with 200+ workstations, and campus-wide gigabit Wi-Fi.</p></div>
+                    </div>
+                    <div class="why-feature reveal">
+                        <div class="wf-icon" style="background:linear-gradient(135deg,#059669,#34d399)"><i data-lucide="brain" style="width:22px;height:22px"></i></div>
+                        <div><h4>AI & Robotics from Grade 6</h4><p>Dedicated STEM labs with 3D printers, Arduino kits, and AI modules — preparing students for tomorrow's careers.</p></div>
+                    </div>
+                    <div class="why-feature reveal">
+                        <div class="wf-icon" style="background:linear-gradient(135deg,#d97706,#fbbf24)"><i data-lucide="heart-handshake" style="width:22px;height:22px"></i></div>
+                        <div><h4>15:1 Student-Teacher Ratio</h4><p>Personalized attention with small batch sizes, individual mentoring, and weekly parent-teacher connect sessions.</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="why-image reveal">
+                <img src="images/classroom.png" alt="Smart Classroom">
+                <div class="why-stats-overlay">
+                    <div class="why-stat"><div class="num">A+</div><div class="lbl">CBSE Rating</div></div>
+                    <div class="why-stat"><div class="num">100%</div><div class="lbl">Board Results</div></div>
+                    <div class="why-stat"><div class="num">Top 50</div><div class="lbl">National Rank</div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Achievements -->
+<section class="section" style="background:#fff">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-badge">Achievements</div>
+            <h2 class="section-title">Awards & Recognitions</h2>
+            <p class="section-subtitle">A decade of consistent excellence recognized at national and international levels.</p>
+        </div>
+        <div class="achievements-grid">
+            <div class="achievement-card reveal">
+                <div class="ach-icon">🏆</div>
+                <div class="ach-year">2024</div>
+                <h4>Best School Award — CBSE</h4>
+                <p>Recognized as the Best CBSE School in the region for outstanding academic results and holistic development programs.</p>
+            </div>
+            <div class="achievement-card reveal">
+                <div class="ach-icon">🥇</div>
+                <div class="ach-year">2024</div>
+                <h4>National Science Olympiad — Gold</h4>
+                <p>12 students won gold medals at the National Science Olympiad; 3 students represented India at the International level.</p>
+            </div>
+            <div class="achievement-card reveal">
+                <div class="ach-icon">💻</div>
+                <div class="ach-year">2023</div>
+                <h4>Google Code-in Champions</h4>
+                <p>Our coding team secured 1st place in the state-level Google Code-in competition among 500+ participating schools.</p>
+            </div>
+            <div class="achievement-card reveal">
+                <div class="ach-icon">⚽</div>
+                <div class="ach-year">2023</div>
+                <h4>SGFI Sports Championship</h4>
+                <p>Winners in basketball and runners-up in athletics at the School Games Federation of India national championship.</p>
+            </div>
+            <div class="achievement-card reveal">
+                <div class="ach-icon">🎭</div>
+                <div class="ach-year">2022</div>
+                <h4>National Youth Parliament — 1st Prize</h4>
+                <p>Our debate team won the National Youth Parliament competition organized by the Ministry of Parliamentary Affairs.</p>
+            </div>
+            <div class="achievement-card reveal">
+                <div class="ach-icon">🌍</div>
+                <div class="ach-year">2022</div>
+                <h4>UNESCO Green School Certification</h4>
+                <p>Awarded the UNESCO Green School certification for sustainable campus practices including solar power and rainwater harvesting.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Courses -->
+<section id="courses" class="section" style="background:#fff">
+    <div class="section-inner">
+        <div class="section-header">
+            <div class="section-badge">NPTEL Certified Programs</div>
+            <h2 class="section-title">Featured Online Courses</h2>
+            <p class="section-subtitle">Industry-recognized certifications from India's premier IITs, available to our students.</p>
+        </div>
+        <div class="courses-grid">
+            <div class="course-card reveal" onclick="openModal('Data Structures & Algorithms with Python','A fundamental course covering algorithmic techniques, data structures, and Python programming logic for complex problem solving.','8 Weeks','Prof. Madhavan Mukund (IIT Madras)','https://swayam.gov.in/explorer?searchText=python','#4f46e5')">
+                <div class="course-head" style="background:#4f46e5"><i data-lucide="code-2" class="bg-icon" style="width:80px;height:80px;color:#fff"></i><span>DSA with Python</span></div>
+                <div class="course-body">
+                    <div class="course-meta"><span class="course-inst" style="color:#4f46e5">IIT Madras</span><span class="course-rating">★ 4.9</span></div>
+                    <h4>Data Structures & Algorithms</h4>
+                    <p class="desc">Master algorithmic thinking with Python programming.</p>
+                    <div class="course-footer"><span>⏱ 8 Weeks</span><span class="course-tag" style="background:#eef2ff;color:#4f46e5">Enroll Now</span></div>
+                </div>
+            </div>
+            <div class="course-card reveal" onclick="openModal('Introduction to Machine Learning','Understand mathematical foundations and implementation of supervised and unsupervised learning algorithms.','12 Weeks','Prof. Balaraman Ravindran (IIT Madras)','https://swayam.gov.in/explorer?searchText=machine+learning','#2563eb')">
+                <div class="course-head" style="background:#2563eb"><i data-lucide="brain-circuit" class="bg-icon" style="width:80px;height:80px;color:#fff"></i><span>Machine Learning</span></div>
+                <div class="course-body">
+                    <div class="course-meta"><span class="course-inst" style="color:#2563eb">IIT Madras</span><span class="course-rating">★ 4.8</span></div>
+                    <h4>Machine Learning Intro</h4>
+                    <p class="desc">The most popular AI course on NPTEL platform.</p>
+                    <div class="course-footer"><span>⏱ 12 Weeks</span><span class="course-tag" style="background:#eff6ff;color:#2563eb">Trending</span></div>
+                </div>
+            </div>
+            <div class="course-card reveal" onclick="openModal('Cloud Computing Foundations','Comprehensive study of distributed systems, virtualization, and cloud service models (IaaS, PaaS, SaaS).','8 Weeks','Prof. Soumya K. Ghosh (IIT Kharagpur)','https://swayam.gov.in/explorer?searchText=cloud+computing','#0891b2')">
+                <div class="course-head" style="background:#0891b2"><i data-lucide="cloud" class="bg-icon" style="width:80px;height:80px;color:#fff"></i><span>Cloud Computing</span></div>
+                <div class="course-body">
+                    <div class="course-meta"><span class="course-inst" style="color:#0891b2">IIT Kharagpur</span><span class="course-rating">★ 4.7</span></div>
+                    <h4>Cloud Computing</h4>
+                    <p class="desc">Infrastructure and modern cloud deployments.</p>
+                    <div class="course-footer"><span>⏱ 8 Weeks</span><span class="course-tag" style="background:#ecfeff;color:#0891b2">New Batch</span></div>
+                </div>
+            </div>
+            <div class="course-card reveal" onclick="openModal('Advanced Project Management','Learn to plan, execute, and monitor complex projects using industry-standard methodologies.','12 Weeks','Prof. R. Sengupta (IIT Kanpur)','https://swayam.gov.in/explorer?searchText=project+management','#d97706')">
+                <div class="course-head" style="background:#d97706"><i data-lucide="briefcase" class="bg-icon" style="width:80px;height:80px;color:#fff"></i><span>Project Mgmt.</span></div>
+                <div class="course-body">
+                    <div class="course-meta"><span class="course-inst" style="color:#d97706">IIT Kanpur</span><span class="course-rating">★ 4.9</span></div>
+                    <h4>Project Management</h4>
+                    <p class="desc">Essential skills for leadership roles.</p>
+                    <div class="course-footer"><span>⏱ 12 Weeks</span><span class="course-tag" style="background:#fffbeb;color:#d97706">Top Rated</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section testimonials-section">
+    <div class="section-inner">
+        <div class="section-header"><div class="section-badge" style="color:#93c5fd">Testimonials</div><h2 class="section-title" style="color:#fff">What People Say</h2></div>
+        <div class="testimonials-track">
+            <div class="testimonials-slider" id="testimonialSlider">
+                <div class="testimonial-card">
+                    <p class="quote">"St. Excellence transformed my daughter's confidence. The teachers go above and beyond, and the campus facilities are truly world-class."</p>
+                    <p class="author">Priya Sharma</p><p class="role">Parent of Grade 10 Student</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="quote">"The NPTEL integration gave me a huge head start in my engineering career. I cleared JEE Advanced with the foundation built here."</p>
+                    <p class="author">Arjun Patel</p><p class="role">Alumni, Batch of 2022</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="quote">"As an educator for 20 years, this is the most supportive and innovative institution I've ever worked with."</p>
+                    <p class="author">Dr. Meena Krishnan</p><p class="role">Head of Science Department</p>
+                </div>
+            </div>
+        </div>
+        <div class="testimonial-dots" id="testimonialDots"></div>
+    </div>
+</section>
+
+<!-- Events -->
+<section id="events" class="section">
+    <div class="section-inner">
+        <div class="section-header"><div class="section-badge">Latest News</div><h2 class="section-title">Upcoming Events</h2><p class="section-subtitle">Stay updated with everything happening at St. Excellence.</p></div>
+        <div class="events-grid">
+            <div class="event-card reveal">
+                <div class="event-img"><img src="images/event.png" alt="Annual Day"></div>
+                <div class="event-body"><span class="event-date">📅 June 15, 2025</span><h4>Annual Day Celebration 2025</h4><p>A grand showcase of talent featuring music, dance, drama performances and prize distribution ceremony.</p></div>
+            </div>
+            <div class="event-card reveal">
+                <div class="event-img"><img src="images/sports.png" alt="Sports Meet"></div>
+                <div class="event-body"><span class="event-date">📅 July 8, 2025</span><h4>Inter-School Sports Championship</h4><p>Hosting 30+ schools for athletics, swimming, basketball, and cricket tournaments on our campus.</p></div>
+            </div>
+            <div class="event-card reveal">
+                <div class="event-img"><img src="images/lab.png" alt="Science Fair"></div>
+                <div class="event-body"><span class="event-date">📅 Aug 20, 2025</span><h4>National Science Exhibition</h4><p>Students showcase innovative projects in robotics, renewable energy, AI and environmental science.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section" style="background:#fff">
+    <div class="section-inner">
+        <div class="section-header"><div class="section-badge">FAQ</div><h2 class="section-title">Frequently Asked Questions</h2></div>
+        <div class="faq-list">
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What boards/curricula does the school follow? <span class="arrow">▼</span></div><div class="faq-a"><p>We are affiliated with both CBSE and ICSE boards. We also offer integrated STEM modules, NPTEL certifications, and Cambridge English assessments from Grade 6.</p></div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What is the admission process? <span class="arrow">▼</span></div><div class="faq-a"><p>Submit the online application form, followed by an entrance assessment and parent-student interaction. Admissions are merit-based with consideration for all-round development.</p></div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What extracurricular activities are available? <span class="arrow">▼</span></div><div class="faq-a"><p>We offer 40+ clubs including robotics, debate, music, art, coding, chess, yoga, swimming, basketball, cricket, and theatre arts with dedicated coaches.</p></div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Is transportation provided? <span class="arrow">▼</span></div><div class="faq-a"><p>Yes, GPS-tracked AC buses cover 25+ routes across the city. All buses have trained attendants and CCTV surveillance for student safety.</p></div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What are the school timings? <span class="arrow">▼</span></div><div class="faq-a"><p>Primary (Grades 1-5): 8:00 AM - 1:30 PM. Secondary (Grades 6-10): 7:30 AM - 2:30 PM. Senior (Grades 11-12): 7:30 AM - 3:00 PM.</p></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section">
+    <div class="section-inner">
+        <div class="contact-grid">
+            <div>
+                <div class="section-badge">Contact Us</div>
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">Have questions? Fill out the form and our team will respond within 24 hours.</p>
+                <div class="contact-info-list">
+                    <div class="contact-info-item"><div class="ci-icon"><i data-lucide="mail"></i></div><div><p class="ci-label">Email</p><p class="ci-value">admissions@excellence.edu</p></div></div>
+                    <div class="contact-info-item"><div class="ci-icon"><i data-lucide="phone"></i></div><div><p class="ci-label">Phone</p><p class="ci-value">+91 98765 43210</p></div></div>
+                    <div class="contact-info-item"><div class="ci-icon"><i data-lucide="map-pin"></i></div><div><p class="ci-label">Address</p><p class="ci-value">123 Education Lane, New Delhi 110001</p></div></div>
+                    <div class="contact-info-item"><div class="ci-icon"><i data-lucide="clock"></i></div><div><p class="ci-label">Office Hours</p><p class="ci-value">Mon-Fri: 8:00 AM - 4:00 PM</p></div></div>
+                </div>
+            </div>
+            <div class="contact-form-box">
+                <form id="contactForm" onsubmit="return handleSubmit(event)">
+                    <!-- Formsubmit.co config (hidden) -->
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_subject" value="New Query from St. Excellence Website">
+                    <input type="hidden" name="_template" value="table">
+                    <div class="form-group"><label for="fname">Full Name *</label><input type="text" id="fname" name="Name" placeholder="Enter your name"><p class="form-error" id="fnameErr">Please enter your full name.</p></div>
+                    <div class="form-group"><label for="femail">Email Address *</label><input type="email" id="femail" name="Email" placeholder="you@example.com"><p class="form-error" id="femailErr">Please enter a valid email.</p></div>
+                    <div class="form-group"><label for="fphone">Phone Number</label><input type="tel" id="fphone" name="Phone" placeholder="+91 XXXXX XXXXX"></div>
+                    <div class="form-group"><label for="fsubject">Subject</label>
+                        <select id="fsubject" name="Subject"><option value="">Select a topic</option><option>Admission Inquiry</option><option>Fee Structure</option><option>Campus Visit</option><option>NPTEL Courses</option><option>Other</option></select>
+                    </div>
+                    <div class="form-group"><label for="fmsg">Message *</label><textarea id="fmsg" name="Message" rows="4" placeholder="How can we help you?"></textarea><p class="form-error" id="fmsgErr">Please enter your message.</p></div>
+                    <button type="submit" class="btn-submit" id="submitBtn">Send Message</button>
+                </form>
+            </div>
+        </div>
+        <div class="map-container reveal">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.5!2d77.2!3d28.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM2JzAwLjAiTiA3N8KwMTInMDAuMCJF!5e0!3m2!1sen!2sin!4v1600000000000" allowfullscreen loading="lazy"></iframe>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-grid">
+        <div>
+            <div class="footer-brand" style="display:flex;align-items:center;gap:10px;margin-bottom:16px"><i data-lucide="graduation-cap" style="color:#3b82f6"></i><span>St. Excellence</span></div>
+            <p style="line-height:1.7;font-size:.9rem">Nurturing the leaders of tomorrow through innovation, character, and academic rigor since 1995.</p>
+            <div class="footer-social"><a href="#">𝕏</a><a href="#">in</a><a href="#">fb</a><a href="#">yt</a></div>
+        </div>
+        <div><h5>Quick Links</h5><ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#courses">Courses</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#events">Events</a></li></ul></div>
+        <div><h5>Resources</h5><ul><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li><li><a href="#">Career</a></li><li><a href="#">Alumni</a></li><li><a href="#">Blog</a></li></ul></div>
+        <div><h5>Newsletter</h5><p style="font-size:.9rem;margin-bottom:12px">Get updates on admissions, events and news.</p>
+            <div class="newsletter-form"><input type="email" placeholder="Your email" id="nlEmail"><button onclick="subscribeNewsletter()">Subscribe</button></div>
+        </div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 St. Excellence International School. All rights reserved.</p></div>
+</footer>
+
+<!-- Course Modal -->
+<div class="modal-overlay" id="courseModal">
+    <div class="modal-box">
+        <div class="modal-header" id="mHead" style="background:#4f46e5">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <h4 id="mTitle">Course Title</h4>
+            <div class="cert-badge">✓ NPTEL Certified</div>
+        </div>
+        <div class="modal-content">
+            <div class="modal-meta">
+                <div class="modal-meta-item"><div class="label">Duration</div><div class="value" id="mDur">8 Weeks</div></div>
+                <div class="modal-meta-item"><div class="label">Instructor</div><div class="value" id="mInst">Prof. Name</div></div>
+                <div class="modal-meta-item"><div class="label">Credits</div><div class="value">3 AICTE</div></div>
+            </div>
+            <div class="modal-desc"><h5>ℹ Course Description</h5><p id="mDesc">Details here...</p></div>
+            <div class="modal-actions">
+                <a id="mLink" href="#" target="_blank" class="btn-primary">View on NPTEL ↗</a>
+                <button class="btn-outline" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox"><button class="lightbox-close" onclick="closeLightbox()">&times;</button><img id="lbImg" src="" alt="Gallery"></div>
+
+<!-- Toast -->
+<div class="toast" id="toast">Message sent successfully!</div>
+
+<!-- Back to Top -->
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
